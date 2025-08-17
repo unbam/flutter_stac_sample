@@ -4,7 +4,7 @@
     "type": "appBar",
     "title": {
       "type": "text",
-      "data": "Flutter Mirai Demo",
+      "data": "Flutter Stac Sample",
       "style": {
         "fontSize": 21
       }

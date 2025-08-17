@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:mirai/mirai.dart';
+import 'package:stac/stac.dart';
 
 import '../counter_cubit.dart';
 import 'increment_action.dart';
 
-class IncrementActionParser implements MiraiActionParser<IncrementAction> {
+class IncrementActionParser implements StacActionParser<IncrementAction> {
   @override
   String get actionType => 'increment';
 

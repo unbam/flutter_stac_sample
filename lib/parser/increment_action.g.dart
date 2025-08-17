@@ -6,10 +6,8 @@ part of 'increment_action.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$IncrementActionImpl _$$IncrementActionImplFromJson(
-        Map<String, dynamic> json) =>
-    _$IncrementActionImpl();
+_IncrementAction _$IncrementActionFromJson(Map<String, dynamic> json) =>
+    _IncrementAction();
 
-Map<String, dynamic> _$$IncrementActionImplToJson(
-        _$IncrementActionImpl instance) =>
+Map<String, dynamic> _$IncrementActionToJson(_IncrementAction instance) =>
     <String, dynamic>{};

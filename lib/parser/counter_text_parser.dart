@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:mirai/mirai.dart';
+import 'package:stac/stac.dart';
 
 import '../counter_cubit.dart';
 import 'counter_text.dart';
 
-class CounterTextParser extends MiraiParser<CounterText> {
+class CounterTextParser extends StacParser<CounterText> {
   const CounterTextParser();
 
   @override
@@ -19,10 +19,8 @@ class CounterTextParser extends MiraiParser<CounterText> {
   Widget parse(BuildContext context, model) {
     return BlocBuilder(
       bloc: BlocProvider.of<CounterCubit>(context),
-      builder: (context, state) => Text(
-        state.toString(),
-        style: model.style?.parse(context),
-      ),
+      builder: (context, state) =>
+          Text(state.toString(), style: model.style?.parse(context)),
     );
   }
 }
