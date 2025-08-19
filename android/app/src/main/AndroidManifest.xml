@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="flutter_mirai_sample"
+        android:label="flutter_stac_sample"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
