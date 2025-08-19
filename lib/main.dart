@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:stac/stac.dart';
 
-import 'counter_cubit.dart';
+import 'counter_page.dart';
 import 'parser/counter_text_parser.dart';
 import 'parser/increment_action_parser.dart';
+import 'part_of_widget_page.dart';
 
 void main() async {
   await Stac.initialize(
@@ -21,24 +21,65 @@ void main() async {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
+  final String title = 'Flutter Stac Sample';
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Stac Sample',
-      home: BlocProvider(
-        create: (context) => CounterCubit(),
-        child: Builder(
-          builder: (context) => Stac.fromNetwork(
-            context: context,
-            request: StacNetworkRequest(
-              url:
-                  'https://gist.githubusercontent.com/unbam/0f23488351c8df29625ae7765b6eacbf/raw/50d1bdc219de268b02fd87b3b3f21d7463903e6b/counter.json',
-              method: Method.get,
+      title: title,
+      home: HomePage(title: title),
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+      ),
+    );
+  }
+}
+
+class HomePage extends StatelessWidget {
+  const HomePage({super.key, required this.title});
+
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
+        title: Text(title),
+      ),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            ElevatedButton(
+              onPressed: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (context) {
+                      return CounterPage();
+                    },
+                  ),
+                );
+              },
+              child: Text('Counter'),
             ),
-          ),
+            SizedBox(
+              height: 20,
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (context) {
+                      return PartOfWidgetPage();
+                    },
+                  ),
+                );
+              },
+              child: Text('Part of widget'),
+            ),
+          ],
         ),
-        // assetsからjsonを読み込む場合はこちら
-        // child: Stac.fromAssets('assets/json/counter.json'),
       ),
     );
   }

@@ -1,0 +1,54 @@
+{
+  "type": "card",
+  "elevation": 1.0,
+  "borderOnForeground": true,
+  "clipBehavior": "antiAlias",
+  "margin": {
+    "top": 8,
+    "bottom": 8
+  },
+  "child": {
+    "type": "column",
+    "children": [
+      {
+        "type": "clipRRect",
+        "borderRadius": {
+            "topLeft": 16,
+            "topRight": 16
+        },
+        "child": {
+          "type": "image",
+          "src": "https://placehold.jp/400x200.png",
+          "alignment": "center",
+          "imageType": "network"
+        }
+      },
+      {
+        "type": "padding",
+        "padding": 16,
+        "child": {
+          "type": "column",
+          "crossAxisAlignment": "start",
+          "children": [
+            {
+                "type": "text",
+                "data": "サンプルタイトル",
+                "style": {
+                  "fontSize": 16,
+                  "fontWeight": "w700"
+                }
+              },
+              {
+                "type": "text",
+                "data": "サンプルテキストサンプルテキストサンプルテキストサンプルテキスト",
+                "style": {
+                  "fontSize": 16,
+                  "fontWeight": "w400"
+                }
+              }
+          ]
+        }
+      }
+    ]
+  }
+}
