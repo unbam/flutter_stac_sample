@@ -716,18 +716,26 @@ packages:
     dependency: "direct main"
     description:
       name: stac
-      sha256: "83d003eb881f7592f27de8ab518a9cf683c641d8643f09d654aa6637a8ae6495"
+      sha256: "4993cc83c09c5d6e8729da924c77dcc9ed09d378f42ce969f4f82663a91d8cf7"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.0-dev.6"
+    version: "1.0.0"
+  stac_core:
+    dependency: "direct main"
+    description:
+      name: stac_core
+      sha256: "1c8d0cc42566b75d7584eb926eb8caaf7aaac5f4e056e5aae3e68d651105a537"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.0"
   stac_framework:
     dependency: transitive
     description:
       name: stac_framework
-      sha256: "54e1a14f01664443f3be3d158781c07e69ab0e04993495ddd0b6b1d68c84875b"
+      sha256: "0cfa8ccc20f32b4e614ba522d88564ac802cc15a8efa6329c9c17af2c568bc48"
       url: "https://pub.dev"
     source: hosted
-    version: "0.3.0"
+    version: "0.4.0"
   stac_logger:
     dependency: transitive
     description:

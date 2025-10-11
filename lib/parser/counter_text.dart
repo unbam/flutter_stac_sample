@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:stac/stac.dart';
+import 'package:stac_core/foundation/text/stac_text_style/stac_text_style.dart';
 
 part 'counter_text.freezed.dart';
 part 'counter_text.g.dart';
