@@ -52,7 +52,7 @@ $Res call({
 });
 
 
-$StacTextStyleCopyWith<$Res>? get style;
+
 
 }
 /// @nodoc
@@ -72,19 +72,7 @@ as String,style: freezed == style ? _self.style : style // ignore: cast_nullable
 as StacTextStyle?,
   ));
 }
-/// Create a copy of CounterText
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$StacTextStyleCopyWith<$Res>? get style {
-    if (_self.style == null) {
-    return null;
-  }
 
-  return $StacTextStyleCopyWith<$Res>(_self.style!, (value) {
-    return _then(_self.copyWith(style: value));
-  });
-}
 }
 
 
@@ -265,7 +253,7 @@ $Res call({
 });
 
 
-@override $StacTextStyleCopyWith<$Res>? get style;
+
 
 }
 /// @nodoc
@@ -286,19 +274,7 @@ as StacTextStyle?,
   ));
 }
 
-/// Create a copy of CounterText
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$StacTextStyleCopyWith<$Res>? get style {
-    if (_self.style == null) {
-    return null;
-  }
 
-  return $StacTextStyleCopyWith<$Res>(_self.style!, (value) {
-    return _then(_self.copyWith(style: value));
-  });
-}
 }
 
 // dart format on
